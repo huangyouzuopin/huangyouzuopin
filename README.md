@@ -1,16 +1,17 @@
-## Hi there 👋
+## 你想玩的这里都有！黄油资源网站最新汉化作品推荐与下载指南
 
-<!--
-**huangyouzuopin/huangyouzuopin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+对于广大绅士玩家而言，最痛苦的莫过于空有神作却因语言隔阂无法“深入交流”。别担心，本黄油网站作为全网老司机心照不宣的秘密基地，主打的就是一个“资源全、汉化快、无套路”。你想玩的，这里全都有！
+网站资源在线: https://www.ntrku.com
+🎮 近期爆款汉化作品推荐
+近期最受瞩目的汉化大作当属深度剧情向RPG《幻欲都市：觉醒》。文本量高达百万字，经过国内顶尖汉化组的精雕细琢，不仅双语翻译贴切，连角色内心潜台词的“神韵”都还原得淋漓尽致。
 
-Here are some ideas to get you started:
+另一款则是互动SLG巅峰之作《夏日狂想曲》的最新精修版。全动态CG配合社团纯手工润色的文本，带入感直接拉满，绝对是你深夜不可错过的精神食粮。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📥 资源安全下载指南
+认准官方发布页：请务必从本站置顶的专属安全通道进入，避免误入盗版镜像网站，防止病毒与流氓软件捆绑。
+
+活用分流网盘：网站提供不限速直链和主流大容量网盘双通道。下载后如遇“文件损坏”提示，通常是网盘吞掉了解压包，只需修改文件后缀名或使用最新版7-Zip解压即可。
+
+解压密码备忘：本站所有汉化资源解压密码统一为页面下方加粗显示的“唯一标识”，请复制后输入，切勿带入空格。
+
+告别“生肉”，拥抱快乐，快来开启你的专属秘密花园吧！
